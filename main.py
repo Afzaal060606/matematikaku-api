@@ -13,7 +13,7 @@ app = FastAPI()
 # Konfigurasi CORS agar React (port 5173) diizinkan mengakses API ini
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"], # Sesuaikan jika React jalan di port lain
+    allow_origins=["*"], # Tanda bintang artinya mengizinkan semua domain
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
